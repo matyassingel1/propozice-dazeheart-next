@@ -1,0 +1,5 @@
+1:"$Sreact.fragment"
+2:I[31964,["/propozice-dazeheart-next/_next/static/chunks/118ly1eo00i8y.js"],"ViewportBoundary"]
+3:I[31964,["/propozice-dazeheart-next/_next/static/chunks/118ly1eo00i8y.js"],"MetadataBoundary"]
+4:"$Sreact.suspense"
+0:{"rsc":["$","$1","h",{"children":[null,["$","$L2",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","div",null,{"hidden":true,"children":["$","$L3",null,{"children":["$","$4",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"DAZEHEART — DJ servis na svatby, maturitní plesy a firemní akce"}],["$","meta","1",{"name":"description","content":"DAZEHEART je tým DJ's z Plzeňského kraje. Od roku 2016 hrajeme na svatbách, maturitních plesech a firemních akcích po celé ČR. Vlastní ozvučení a světelná technika, playlist vždy na míru, jezdíme ve dvou kvůli zastupitelnosti. Booking: booking@dazeheart.cz."}]]}]}]}],null]}],"isPartial":false,"staleTime":300,"varyParams":null,"buildId":"ggU5SOxETyerYDh-lGdAj"}
